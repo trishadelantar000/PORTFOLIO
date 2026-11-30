@@ -1,3 +1,4 @@
+
 const Home = () => {
     return (
         <section
@@ -48,7 +49,7 @@ const Home = () => {
 
                         <div className="overflow-hidden rounded-sm border border-white/10 bg-[#151515] p-2">
                             <img
-                                src="/trisha.jpg"
+                                src={`${import.meta.env.BASE_URL}trisha.jpg`}
                                 alt="Trisha Delantar"
                                 className="h-[420px] w-full object-cover sm:h-[500px]"
                             />

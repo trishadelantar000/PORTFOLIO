@@ -1,35 +1,36 @@
+
 const skills = [
     {
         name: "HTML",
-        logo: "/logos/html.png",
+        logo: "logos/html.png",
     },
     {
         name: "CSS",
-        logo: "/logos/css.png",
+        logo: "logos/css.png",
     },
     {
         name: "JavaScript",
-        logo: "/logos/javascript.png",
+        logo: "logos/javascript.png",
     },
     {
         name: "TypeScript",
-        logo: "/logos/typescript.png",
+        logo: "logos/typescript.png",
     },
     {
         name: "React",
-        logo: "/logos/react.png",
+        logo: "logos/react.png",
     },
     {
         name: "Tailwind CSS",
-        logo: "/logos/tailwind.png",
+        logo: "logos/tailwind.png",
     },
     {
         name: "Java",
-        logo: "/logos/java.png",
+        logo: "logos/java.png",
     },
     {
         name: "C++",
-        logo: "/logos/cpp.png",
+        logo: "logos/cpp.png",
     },
 ];
 
@@ -40,7 +41,6 @@ const Skills = () => {
             className="bg-[#111111] px-6 py-24 text-white lg:px-10"
         >
             <div className="mx-auto max-w-7xl">
-
                 <p className="mb-3 text-sm font-bold uppercase tracking-[0.3em] text-green-700">
                     What I'm learning
                 </p>
@@ -57,7 +57,7 @@ const Skills = () => {
                         >
                             <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-white p-2">
                                 <img
-                                    src={skill.logo}
+                                    src={`${import.meta.env.BASE_URL}${skill.logo}`}
                                     alt={`${skill.name} logo`}
                                     className="h-full w-full object-contain"
                                 />
@@ -69,7 +69,6 @@ const Skills = () => {
                         </div>
                     ))}
                 </div>
-
             </div>
         </section>
     );

@@ -20,7 +20,7 @@ const About = () => {
                     <div className="space-y-5 text-gray-400 leading-7">
                         <p>
                             I am currently studying Computer Science and learning
-                            different areas of programming and web development. I am student at Catanduanes State University'
+                            different areas of programming and web development. I am a student at Catanduanes State University.
                         </p>
 
                         <p>
